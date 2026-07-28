@@ -20,7 +20,7 @@ Grade and Assignment Tracker that allows students and teachers to manage account
 | 1 — Accounts |John Ly |6e4st | | | |  | planned |
 | 2 — Courses & Enrollment |Dominic Casoli |dcasoliprettyawesome| | | | | planned |
 | 3 — Assignments |Oswald Perales |operalescs| | | | | planned |
-| 4 — Attendance & Reports |Alvin Chiu  |achiu-CSUMB | | | |CSV export, calendar view, email notifications. | planned |
+| 5 — Attendance & Reports |Alvin Chiu  |achiu-CSUMB | | | |CSV export, calendar view, email notifications. | planned |
 
 _Status values: planned · in-progress · complete_
 
@@ -32,7 +32,6 @@ Issue if the team later decides to attempt it for extra credit._
 - Slice 1 — Admin role and password reset: out of scope.
 - Slice 2 — Sections, waitlists, and capacity limits: out of scope.
 - Slice 3 — Due-date reminders, attachments, and weighted categories: out of scope.
-- Slice 5 — CSV export, calendar view, and email notifications: out of scope.
 
 ## Code Review Log
 | PR | Author | Human reviewer(s) | AI review (link) | Outcome |
