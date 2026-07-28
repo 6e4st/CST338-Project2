@@ -20,7 +20,7 @@ Grade and Assignment Tracker that allows students and teachers to manage account
 | 1 — Accounts |John Ly |6e4st | | | |  | planned |
 | 2 — Courses & Enrollment |Dominic Casoli |dcasoliprettyawesome| | | | | planned |
 | 3 — Assignments |Oswald Perales |operalescs| | | | | planned |
-| 5 — Attendance & Reports |Alvin Chiu  |achiu-CSUMB | | | |CSV export, calendar view, email notifications. | planned |
+| 4 — Grades & Statistics |Alvin Chiu  |achiu-CSUMB | | | |weighted categories, GPA calc, distribution charts | planned |
 
 _Status values: planned · in-progress · complete_
 
@@ -28,7 +28,7 @@ _Status values: planned · in-progress · complete_
 _Slices and beyond-scope items we are consciously NOT building. Move an item to a tracked
 Issue if the team later decides to attempt it for extra credit._
 
-- Slice 4 — Grades & Statistics: not building because of team size.
+- Slice 5 — Attendance and Reports: not building because of team size.
 - Slice 1 — Admin role and password reset: out of scope.
 - Slice 2 — Sections, waitlists, and capacity limits: out of scope.
 - Slice 3 — Due-date reminders, attachments, and weighted categories: out of scope.
