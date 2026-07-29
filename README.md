@@ -18,7 +18,7 @@ Grade and Assignment Tracker that allows students and teachers to manage account
 | Slice | Owner | GitHub username | Issues | Branch(es) | PR(s) | Enhancement chosen | Status |
 |-------|-------|-----------------|--------|------------|-------|--------------------|--------|
 | 1 — Accounts |John Ly |6e4st | | | |  | planned |
-| 2 — Courses & Enrollment |Dominic Casoli |dcasoliprettyawesome| | | | | planned |
+| 2 — Courses & Enrollment |Dominic Casoli |dcasoliprettyawesome| | | |Waitlists | planned |
 | 3 — Assignments |Oswald Perales |operalescs| | | | | planned |
 | 4 — Grades & Statistics |Alvin Chiu  |achiu-CSUMB | | | |TableView / ListView populated with live data | planned |
 
