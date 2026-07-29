@@ -17,7 +17,7 @@ Grade and Assignment Tracker that allows students and teachers to manage account
 ## Team & Slice Ownership
 | Slice | Owner | GitHub username | Issues | Branch(es) | PR(s) | Enhancement chosen | Status |
 |-------|-------|-----------------|--------|------------|-------|--------------------|--------|
-| 1 — Accounts |John Ly |6e4st | | | |  | planned |
+| 1 — Accounts |John Ly |6e4st | | | |Admin role and password reset | planned |
 | 2 — Courses & Enrollment |Dominic Casoli |dcasoliprettyawesome| | | |Waitlists | planned |
 | 3 — Assignments |Oswald Perales |operalescs| | | | | planned |
 | 4 — Grades & Statistics |Alvin Chiu  |achiu-CSUMB | | | |TableView / ListView populated with live data | planned |
@@ -29,7 +29,6 @@ _Slices and beyond-scope items we are consciously NOT building. Move an item to 
 Issue if the team later decides to attempt it for extra credit._
 
 - Slice 5 — Attendance and Reports: not building because of team size.
-- Slice 1 — Admin role and password reset: out of scope.
 - Slice 2 — Sections, waitlists, and capacity limits: out of scope.
 - Slice 3 — Due-date reminders, attachments, and weighted categories: out of scope.
 
