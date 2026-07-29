@@ -20,7 +20,7 @@ Grade and Assignment Tracker that allows students and teachers to manage account
 | 1 — Accounts |John Ly |6e4st | | | |Admin role and password reset | planned |
 | 2 — Courses & Enrollment |Dominic Casoli |dcasoliprettyawesome| | | |Waitlists | planned |
 | 3 — Assignments |Oswald Perales |operalescs| | | | | planned |
-| 4 — Grades & Statistics |Alvin Chiu  |achiu-CSUMB | | | |TableView / ListView populated with live data | planned |
+| 4 — Grades & Statistics |Alvin Chiu  |achiu-CSUMB | |alvin/grade-ui | |TableView / ListView populated with live data | planned |
 
 _Status values: planned · in-progress · complete_
 
